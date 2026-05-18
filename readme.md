@@ -1,68 +1,126 @@
-# Podcast Manager
+# 🎙️ Podcast Manager API
 
-## Descrição
+Projeto desenvolvido durante o desafio da DIO com o objetivo de criar uma Web API utilizando Node.js e TypeScript sem o uso de frameworks. A aplicação realiza o gerenciamento de podcasts, aplicando conceitos de rotas, arquitetura em camadas, manipulação de requisições HTTP e organização de código.
 
-O Podcast Manager é uma aplicação inspirada no estilo da Netflix, que permite centralizar diferentes episódios de podcasts separados por categoria. Este projeto visa facilitar o acesso e a organização de episódios de podcasts em formato de vídeo, proporcionando uma experiência de navegação intuitiva e agradável para os usuários.
+---
 
-## Funcionalidades
+# 🚀 Tecnologias Utilizadas
 
-- **Listar os episódios de podcasts em sessões de categorias:** Os episódios são organizados em categorias como saúde, bodybuilder, mentalidade e humor, permitindo aos usuários explorar facilmente os conteúdos disponíveis.
-- **Filtrar episódios por nome de podcast:** Os usuários podem realizar buscas específicas por nome de podcast, facilitando o acesso aos episódios desejados.
+- Node.js
+- TypeScript
+- HTTP nativo
+- tsx
+- tsup
 
-## Implementação
+---
 
-### Listar os episódios de podcasts em sessões de categorias
+# 📚 Objetivos do Projeto
 
-- **Endpoint:** `GET /list`
-- **Descrição:** Retorna uma lista de episódios de podcasts organizados por categorias.
-- **Exemplo de resposta:**
+- Criar uma API REST sem frameworks
+- Trabalhar com rotas HTTP
+- Organizar o projeto em camadas
+- Aplicar boas práticas com TypeScript
+- Fortalecer conhecimentos em backend
 
-```json
-[
-  {
-    "podcastName": "flow",
-    "episode": "CBUM - Flow #319",
-    "videoId": "pQSuQmUfS30",
-    "cover": "https://i.ytimg.com/vi/pQSuQmUfS30/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=pQSuQmUfS30",
-    "categories": ["saúde", "esporte", "bodybuilder"]
-  },
-  {
-    "podcastName": "flow",
-    "episode": "RUBENS BARRICHELLO - Flow #339",
-    "videoId": "4KDGTdiOV4I",
-    "cover": "https://i.ytimg.com/vi/4KDGTdiOV4I/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=4KDGTdiOV4I",
-    "categories": ["esporte", "corrida"]
-  }
-]
+---
+
+# 📁 Estrutura do Projeto
+
+```bash
+src/
+├── controllers/
+├── services/
+├── repositories/
+├── models/
+├── routes/
+└── server.ts
 ```
 
-### Filtrar episódios por nome de podcast
+---
 
-- **Endpoint:** `GET /episode?podcastName={nome}`
-- **Descrição:** Retorna uma lista de episódios de podcast com base no nome do podcast fornecido.
-- **Exemplo de requisição:** `GET /episode?podcastName=flow`
+# ⚙️ Como Executar o Projeto
 
-## Tecnologias Utilizadas
+## Clone o repositório
 
-- **[TypeScript](https://www.typescriptlang.org/):** Linguagem de programação utilizada para o desenvolvimento do projeto.
-- **[Tsup](https://github.com/egoist/tsup):** Ferramenta de construção e empacotamento para projetos TypeScript.
-- **[Tsx](https://github.com/egoist/tsx):** Compilador TypeScript que suporta a construção de projetos.
-- **[Node.js](https://nodejs.org/):** Ambiente de execução JavaScript que permite executar código JavaScript do lado do servidor.
-- **[@types/node](https://www.npmjs.com/package/@types/node):** Pacote de definições de tipos para Node.js para auxiliar no desenvolvimento com TypeScript.
+```bash
+git clone https://github.com/seu-usuario/podcast-manager-api.git
+```
 
-## Como Utilizar
+## Acesse a pasta do projeto
 
-1. Clone este repositório.
-2. Instale as dependências usando `npm install`.
-3. Inicie o servidor executando `start:dev`.
-4. Acesse os endpoints fornecidos para listar os episódios de podcasts ou filtrá-los por nome de podcast.
+```bash
+cd podcast-manager-api
+```
 
-## Contribuição
+## Instale as dependências
 
-Contribuições são bem-vindas! Sinta-se à vontade para abrir problemas ou enviar solicitações de recebimento (pull requests) para melhorar este projeto.
+```bash
+npm install
+```
 
-## Licença
+## Execute o projeto
+
+```bash
+npm run start:dev
+```
+
+---
+
+# 📌 Rotas da API
+
+| Método | Endpoint | Descrição |
+|--------|-----------|------------|
+| GET | /podcasts | Lista todos os podcasts |
+| GET | /episodes | Lista episódios |
+| POST | /podcasts | Adiciona um podcast |
+| PUT | /podcasts/:id | Atualiza um podcast |
+| DELETE | /podcasts/:id | Remove um podcast |
+
+---
+
+# 🔥 Funcionalidades
+
+- Listagem de podcasts
+- Cadastro de podcasts
+- Atualização de dados
+- Exclusão de registros
+- Organização em arquitetura modular
+- API desenvolvida sem frameworks
+
+---
+
+# 🛠️ Melhorias Futuras
+
+- [ ] Integração com banco de dados
+- [ ] Docker
+- [ ] Deploy online
+- [ ] Autenticação JWT
+- [ ] Testes automatizados
+- [ ] Documentação Swagger
+
+---
+
+# 📷 Preview do Projeto
+
+Adicione prints ou gifs aqui.
+
+---
+
+# 🔗 Links Úteis
+
+- Repositório original:
+https://github.com/felipeAguiarCode/node-ts-webapi-without-frameworks-podcast-menager
+
+- Node.js:
+https://nodejs.org/
+
+- TypeScript:
+https://www.typescriptlang.org/
+
+---
+
+# 👨‍💻 Autor
+
+Desenvolvido por Seu Nome 🚀
 
 Este projeto está licenciado sob a [MIT License](LICENSE).
